@@ -1,0 +1,26 @@
+[application]
+
+[web.app]
+
+# HTML title tag content
+title = "dx_lucee_log_reader"
+
+# include `assets` in web platform
+[web.resource]
+
+# Additional CSS style files
+style = []
+
+# Additional JavaScript files
+script = []
+
+[web.resource.dev]
+
+# Javascript code file
+# serve: [dev-server] only
+script = []
+
+[bundle]
+identifier = "ch.emotions.bschwarz"
+publisher = "Boris Schwarz"
+icon = ["icons/icon.ico"]

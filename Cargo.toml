@@ -1,0 +1,23 @@
+[package]
+name = "dx_lucee_log_reader"
+version = "0.1.1"
+authors = ["Boris <bschwarz@emotions.ch>"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+dioxus = { version = "0.7.1", features = [] }
+rfd = "0.15"
+walkdir = "2"
+csv = "1"
+serde = { version = "1", features = ["derive"] }
+regex = "1"
+chrono = "0.4"
+dirs = "5.0"
+
+[features]
+default = ["desktop"]
+web = ["dioxus/web"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
